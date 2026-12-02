@@ -50,6 +50,11 @@
 
 .home-preview-picker-list svg { width: .9rem; height: .9rem; flex: none; color: var(--blue); }
 
+@media (max-width: 22rem) {
+  .home-preview-picker-list svg { display: none; }
+  .home-preview-picker-list span { min-width: 0; overflow-wrap: anywhere; }
+}
+
 @media (min-width: 39rem) {
   .home-preview-picker-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
